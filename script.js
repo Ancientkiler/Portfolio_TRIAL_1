@@ -175,19 +175,26 @@
     const heroReveals = $$('.hero .reveal');
     gsap.fromTo(heroReveals, { opacity: 0, y: 24 }, {
       opacity: 1, y: 0, duration: .75, stagger: .08, ease: 'power3.out',
-      clearProps: 'transform,opacity', delay: .1
+      delay: .1,
+      onComplete: () => heroReveals.forEach(el => {
+        el.classList.add('is-revealed');
+        gsap.set(el, { clearProps: 'transform,opacity' });
+      })
     });
     if (window.ScrollTrigger) {
       const others = $$('.reveal').filter(el => !el.closest('.hero'));
       others.forEach(el => {
         gsap.fromTo(el, { opacity: 0, y: 22 }, {
           opacity: 1, y: 0, duration: .55, ease: 'power2.out',
-          clearProps: 'transform,opacity',
+          onComplete: () => {
+            el.classList.add('is-revealed');
+            gsap.set(el, { clearProps: 'transform,opacity' });
+          },
           scrollTrigger: { trigger: el, start: 'top 90%', once: true }
         });
       });
     } else {
-      gsap.set($$('.reveal'), { opacity: 1, y: 0, clearProps: 'transform,opacity' });
+      $$('.reveal').forEach(el => el.classList.add('is-revealed'));
     }
   }
 
@@ -235,7 +242,10 @@
     stackCards.forEach(card => {
       const show = cat === 'all' || card.dataset.cat === cat;
       card.classList.toggle('is-hidden', !show);
-      if (show && hasGSAP && !reduced) gsap.fromTo(card, { opacity: .4, y: 8 }, { opacity: 1, y: 0, duration: .3, ease: 'power2.out', clearProps: 'transform,opacity' });
+      if (show && hasGSAP && !reduced) {
+        card.classList.add('is-revealed');
+        gsap.fromTo(card, { opacity: .4, y: 8 }, { opacity: 1, y: 0, duration: .3, ease: 'power2.out', clearProps: 'transform,opacity' });
+      }
     });
     if (window.ScrollTrigger) ScrollTrigger.refresh();
   }));

@@ -416,7 +416,7 @@ button { cursor: pointer; }
 .toast.is-visible { opacity: 1; transform: none; }
 
 /* Reveal animation: only activated when JS confirms motion is allowed */
-.js-motion .reveal { opacity: 0; transform: translateY(22px); }
+.js-motion .reveal:not(.is-revealed) { opacity: 0; transform: translateY(22px); }
 
 /* Responsive */
 @media (max-width: 1080px) {
