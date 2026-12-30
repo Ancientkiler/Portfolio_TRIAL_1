@@ -1,240 +1,390 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anurag Ramola | Cyber Security Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anurag Ramola — Cloud &amp; Cybersecurity | Network Telemetry</title>
+  <meta name="description" content="Anurag Ramola — MCA student, Certified Ethical Hacker (CEH), Azure AZ-900. Building secure cloud infrastructure and six-protocol network telemetry systems.">
+  <meta name="theme-color" content="#05070b">
+  <meta property="og:title" content="Anurag Ramola // ANURAG.SEC">
+  <meta property="og:description" content="Cloud &amp; Cybersecurity portfolio. Network Telemetry Testbed, CEH, AZ-900, IIT Kanpur certifications.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Anurag Ramola","jobTitle":"Cloud & Cybersecurity Professional","email":"anuragramola20@gmail.com","telephone":"+91 7669390963","address":{"@type":"PostalAddress","addressCountry":"IN"},"sameAs":["https://github.com/Ancientkiler"]}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
-    <div class="noise"></div>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Anurag Security, back to top">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        ANURAG<span class="accent">.SEC</span>
+      </a>
 
-    <nav>
-    <div class="logo">ANURAG<span>.SEC</span></div>
-    <div class="menu-btn" id="toggle-btn">MENU</div>
-</nav>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#profile"><span class="nav-num">01</span> PROFILE</a>
+        <a href="#project"><span class="nav-num">02</span> RESEARCH</a>
+        <a href="#stack"><span class="nav-num">03</span> STACK</a>
+        <a href="#certs"><span class="nav-num">04</span> CERTS</a>
+        <a href="#contact"><span class="nav-num">05</span> CONTACT</a>
+      </nav>
 
-    <div class="nav-overlay">
-    <div class="nav-content">
-        <ul class="nav-links-list">
-            <li class="nav-item"><a href="#about" class="nav-link">01. PROFILE_DATA</a></li>
-            <li class="nav-item"><a href="#projects" class="nav-link">02. DEPLOYED_SYSTEMS</a></li>
-            <li class="nav-item"><a href="#contact" class="nav-link">03. COMMUNICATION</a></li>
-        </ul>
-        <div class="nav-footer">
-            <p>ANURAG RAMOLA // 2025</p>
-        </div>
+      <div class="header-actions">
+        <a class="btn btn-sm btn-outline cv-top" href="Anurag_CV.pdf" download="Anurag_Ramola_CV.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          CV
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+          <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="menu-label">MENU</span>
+        </button>
+      </div>
     </div>
-</div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
 
-    <div class="smooth-wrapper">
-        
-        <section class="hero">
-    <div class="hero-content">
-        <p class="tagline reveal-text">CLOUD // CYBER_SECURITY</p>
-        <h1 class="glitch-header">
-            <span class="reveal">ANURAG</span><br>
-            <span class="reveal outline">RAMOLA</span>
-        </h1>
+  <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <p class="drawer-kicker">// NAVIGATION_MATRIX</p>
+      <ul class="drawer-links">
+        <li><a href="#profile"><span>01</span> PROFILE_DATA</a></li>
+        <li><a href="#project"><span>02</span> TELEMETRY_TESTBED</a></li>
+        <li><a href="#stack"><span>03</span> TECH_STACK</a></li>
+        <li><a href="#certs"><span>04</span> CERTIFICATIONS</a></li>
+        <li><a href="#contact"><span>05</span> COMMUNICATION</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="Anurag_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary">OPEN CV PDF <span aria-hidden="true">↗</span></a>
+        <p>ANURAG RAMOLA // 2026</p>
+      </div>
     </div>
+  </div>
 
-    <div class="hero-image-container">
-        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop" class="hero-img" alt="Cyber Visual">
-    </div>
-
-    <div class="hero-footer">
-        <div class="location">
-            <i class="fas fa-map-marker-alt"></i> MEERUT / DELHI
-        </div>
-        <div class="scroll-indicator">SCROLL TO INITIALIZE SYSTEM_</div>
-    </div>
-</section>
-
-        <section class="marquee-section">
-            <div class="marquee-track">
-                <div class="marquee-content">
-                    ETHICAL HACKING • AZURE • LINUX ADMIN • NETWORK SECURITY • AWS EC2 • DOCKER • JAVA • C++ • FIREWALL CONFIG • PYTHON • 
-                    ETHICAL HACKING • AZURE • LINUX ADMIN • NETWORK SECURITY • AWS EC2 • DOCKER • JAVA • C++ • FIREWALL CONFIG • PYTHON •
-                </div>
-            </div>
-        </section>
-
-        <section class="credentials" id="about">
-            <div class="section-header">
-                <h2>// PROFILE DATA</h2>
-            </div>
-            
-            <div class="bento-grid">
-                <div class="card bio-card">
-                    <h3>01. SUMMARY</h3>
-                    <p>Motivated BCA student at <strong>IIMT University</strong> (2025). Skilled in identifying vulnerabilities and administering cloud environments. Certified in Ethical Hacking (CEH) and Azure Fundamentals.</p>
-                </div>
-
-                <div class="card edu-card">
-                    <h3>02. EDUCATION</h3>
-                    <ul class="list-spec">
-                        <li>
-                            <span class="year">2025</span>
-                            <div class="details">
-                                <strong>BCA (Cloud & Cyber Security)</strong>
-                                <span>IIMT University, Meerut</span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="year">2022</span>
-                            <div class="details">
-                                <strong>12th Grade</strong>
-                                <span>Kendriya Vidyalaya Sec 12 Dwarka</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="card cert-card">
-                    <h3>03. CERTIFICATIONS</h3>
-                    <div class="tag-cloud">
-                        <span class="tag">IIT Kanpur: Cyber Security</span>
-                        <span class="tag">IIT Kanpur: Adv Cloud (Azure)</span>
-                        <span class="tag">IIT Kanpur: Linux Admin</span>
-                        <span class="tag">Microsoft Azure Fundamentals</span>
-                        <span class="tag">AWS Cloud Intro</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="project-deck-section" id="projects">
-    <div class="section-header center-text">
-        <p class="tagline">PORTFOLIO // INTERACTIVE</p>
-        <h2>DEPLOYED_SYSTEMS</h2>
-    </div>
-
-    <div class="deck-container">
-        
-        <div class="card-item">
-            <div class="card-inner">
-                <div class="card-front">
-                    <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=600&auto=format&fit=crop" alt="Project 1">
-                    <div class="card-content">
-                        <h3>CLOUD LOCK</h3>
-                        <p>AWS ENCRYPTION SUITE</p>
-                    </div>
-                </div>
-                <div class="card-back">
-                    <h3>CLOUD LOCK</h3>
-                    <p>Secure file storage using S3 & AES-256 encryption with Python.</p>
-                    <a href="#" class="btn-sm">GITHUB</a>
-                </div>
-            </div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            CLOUD // CYBERSECURITY // NETWORK TELEMETRY
+          </div>
+          <h1 id="hero-title" class="hero-title">
+            <span class="title-line reveal"><span>ANURAG</span></span>
+            <span class="title-line reveal outline"><span>RAMOLA</span></span>
+          </h1>
+          <p class="hero-lead reveal">
+            MCA student &amp; <strong>Certified Ethical Hacker</strong> securing cloud infrastructure,
+            building <strong>six-protocol network telemetry</strong>, and turning packets into actionable defense.
+          </p>
+          <div class="hero-ctas reveal">
+            <a href="#project" class="btn btn-primary">
+              EXPLORE RESEARCH
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+            </a>
+            <a href="Anurag_CV.pdf" download="Anurag_Ramola_CV.pdf" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              DOWNLOAD CV
+            </a>
+          </div>
+          <div class="hero-meta reveal">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> INDIA · MEERUT / DELHI</span>
+            <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span> OPEN TO INTERNSHIPS</span>
+          </div>
         </div>
 
-        <div class="card-item">
-            <div class="card-inner">
-                <div class="card-front">
-                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=600&auto=format&fit=crop" alt="Project 2">
-                    <div class="card-content">
-                        <h3>NET-GUARD</h3>
-                        <p>TRAFFIC ANALYZER</p>
-                    </div>
-                </div>
-                <div class="card-back">
-                    <h3>NET-GUARD</h3>
-                    <p>Real-time packet sniffing and anomaly detection using Java.</p>
-                    <a href="#" class="btn-sm">GITHUB</a>
-                </div>
-            </div>
+        <aside class="hero-panel reveal" aria-label="Live telemetry overview">
+          <div class="panel-top">
+            <span class="panel-title"><span class="term-caret" aria-hidden="true">▸</span> telemetry_daemon.log</span>
+            <span class="panel-badge" id="packet-clock">00:00:00</span>
+          </div>
+          <div class="panel-protocols" id="protocol-feed">
+            <div class="proto-row" data-proto="SNMP"><span class="proto-name">SNMP</span><span class="proto-bar"><i style="--w:64%"></i></span><span class="proto-count" data-base="41200">41,200</span></div>
+            <div class="proto-row" data-proto="NETFLOW V5"><span class="proto-name">NETFLOW V5</span><span class="proto-bar"><i style="--w:82%"></i></span><span class="proto-count" data-base="58640">58,640</span></div>
+            <div class="proto-row" data-proto="SFLOW V5"><span class="proto-name">SFLOW V5</span><span class="proto-bar"><i style="--w:48%"></i></span><span class="proto-count" data-base="29880">29,880</span></div>
+            <div class="proto-row" data-proto="IPFIX"><span class="proto-name">IPFIX</span><span class="proto-bar"><i style="--w:73%"></i></span><span class="proto-count" data-base="49110">49,110</span></div>
+            <div class="proto-row" data-proto="GNMI"><span class="proto-name">GNMI</span><span class="proto-bar"><i style="--w:91%"></i></span><span class="proto-count" data-base="63350">63,350</span></div>
+            <div class="proto-row proto-hot" data-proto="INT"><span class="proto-name">INT</span><span class="proto-bar"><i style="--w:99%"></i></span><span class="proto-count" data-base="71204">71,204</span></div>
+          </div>
+          <div class="panel-divider"></div>
+          <div class="panel-metrics">
+            <div><span class="metric-val">6</span><span class="metric-label">TELEMETRY METHODS</span></div>
+            <div><span class="metric-val">~40<small>ms</small></span><span class="metric-label">MICROBURST WINDOW</span></div>
+            <div><span class="metric-val">1</span><span class="metric-label">UNIFIED SQLITE DB</span></div>
+          </div>
+          <div class="panel-foot"><span class="pulse-dot" aria-hidden="true"></span> ALL COLLECTORS NOMINAL · P4/BMv2 ACTIVE</div>
+        </aside>
+      </div>
+      <a class="scroll-cue" href="#profile"><span>SCROLL TO INITIALIZE</span><span class="scroll-line" aria-hidden="true"></span></a>
+    </section>
+
+    <div class="ticker" aria-label="Core technologies">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>CEH</span><i>✳</i><span>AZ-900</span><i>✳</i><span>P4 / BMV2</span><i>✳</i><span>GNMI</span><i>✳</i><span>INT</span><i>✳</i><span>MININET</span><i>✳</i><span>OPEN vSWITCH</span><i>✳</i><span>PYTHON</span><i>✳</i><span>AWS EC2 / S3</span><i>✳</i><span>AZURE</span><i>✳</i><span>LINUX</span><i>✳</i><span>FLASK</span><i>✳</i><span>SCAPY</span><i>✳</i>
         </div>
-
-        <div class="card-item">
-            <div class="card-inner">
-                <div class="card-front">
-                    <img src="https://images.wallpapersden.com/image/download/jett-in-valorant_a25pZWmUmZqaraWkpJRobWllrWdma2U.jpg" alt="Project 3">
-                    <div class="card-content">
-                        <h3>ZERO TRUST</h3>
-                        <p>LINUX HARDENING</p>
-                    </div>
-                </div>
-                <div class="card-back">
-                    <h3>ZERO TRUST</h3>
-                    <p>Bash automation for firewall config and port security.</p>
-                    <a href="#" class="btn-sm">GITHUB</a>
-                </div>
-            </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>CEH</span><i>✳</i><span>AZ-900</span><i>✳</i><span>P4 / BMV2</span><i>✳</i><span>GNMI</span><i>✳</i><span>INT</span><i>✳</i><span>MININET</span><i>✳</i><span>OPEN vSWITCH</span><i>✳</i><span>PYTHON</span><i>✳</i><span>AWS EC2 / S3</span><i>✳</i><span>AZURE</span><i>✳</i><span>LINUX</span><i>✳</i><span>FLASK</span><i>✳</i><span>SCAPY</span><i>✳</i>
         </div>
-
-        <div class="card-item">
-            <div class="card-inner">
-                <div class="card-front">
-                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop" alt="Project 4">
-                    <div class="card-content">
-                        <h3>ETHICAL BOT</h3>
-                        <p>PEN-TESTING TOOL</p>
-                    </div>
-                </div>
-                <div class="card-back">
-                    <h3>ETHICAL BOT</h3>
-                    <p>Automated vulnerability scanner for web applications.</p>
-                    <a href="#" class="btn-sm">GITHUB</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="card-item">
-            <div class="card-inner">
-                <div class="card-front">
-                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop" alt="Project 5">
-                    <div class="card-content">
-                        <h3>SECURE CHAT</h3>
-                        <p>E2E MESSAGING</p>
-                    </div>
-                </div>
-                <div class="card-back">
-                    <h3>SECURE CHAT</h3>
-                    <p>Socket-based chat app with RSA encryption integration.</p>
-                    <a href="#" class="btn-sm">GITHUB</a>
-                </div>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-        <section class="contact" id="contact">
-            <div class="contact-content">
-                <p>AVAILABLE FOR INTERNSHIPS</p>
-                <h2 class="email-link">
-                    <a href="mailto:ayushramola789@gmail.com">AYUSHRAMOLA789<br>@GMAIL.COM</a>
-                </h2>
-                <div class="footer-grid">
-                    <div class="col">
-                        <h4>PHONE</h4>
-                        <p>+91 7669390963</p>
-                    </div>
-                    <div class="col">
-                        <h4>SOCIALS</h4>
-                        <a href="#">LINKEDIN</a> <br>
-                        <a href="#">GITHUB</a>
-                    </div>
-                    <div class="col">
-                        <h4>RESUME</h4>
-                        <a href="#" class="btn-download">DOWNLOAD PDF</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
+      </div>
     </div>
 
-    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <!-- PROFILE -->
+    <section class="section" id="profile" aria-labelledby="profile-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 // PROFILE_DATA</span>
+          <h2 id="profile-title">BUILT FOR <span class="accent">VISIBILITY</span><br>AND DEFENSE.</h2>
+          <p class="section-sub">Cloud security grounded in real network measurement — from firewall rules to packet-level telemetry.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-wide reveal">
+            <div class="card-head"><span class="card-tag">PROFESSIONAL PROFILE</span><span class="card-id">/01</span></div>
+            <p class="lead-text">
+              Ambitious <strong>MCA student at K.R. Mangalam University</strong> with a completed BCA in Cloud &amp; Cyber Security.
+              <strong>Certified Ethical Hacker (CEH)</strong> with a strong technical foundation in Azure, AWS, and Linux administration.
+              Passionate about securing cloud infrastructure and developing secure web applications, with proven ability to integrate
+              security best practices into the development lifecycle and hands-on experience in networking and firewall management.
+            </p>
+            <div class="focus-chips">
+              <span>CLOUD HARDENING</span><span>NETWORK TELEMETRY</span><span>SECURE WEB APPS</span><span>VULNERABILITY ASSESSMENT</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-head"><span class="card-tag">EDUCATION</span><span class="card-id">/02</span></div>
+            <ol class="timeline">
+              <li><span class="tl-year">2025—PRESENT</span><strong>MCA · K.R. Mangalam University</strong><span>Master of Computer Applications</span></li>
+              <li><span class="tl-year">2025</span><strong>BCA · IIMT University, Meerut</strong><span>Cloud &amp; Cyber Security · Graduated</span></li>
+              <li><span class="tl-year">2022</span><strong>Senior Secondary (12th)</strong><span>Kendriya Vidyalaya Sec 12 Dwarka</span></li>
+              <li><span class="tl-year">2020</span><strong>Secondary (10th)</strong><span>Kendriya Vidyalaya Sikh Lines</span></li>
+            </ol>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="card-head"><span class="card-tag">OPERATING PRINCIPLES</span><span class="card-id">/03</span></div>
+            <div class="principle-list">
+              <div><span class="principle-num">01</span><div><strong>Measure before you defend</strong><p>Sub-second network events deserve sub-second visibility, not 5-minute polls.</p></div></div>
+              <div><span class="principle-num">02</span><div><strong>Security in the lifecycle</strong><p>Integrating controls from build to deployment instead of bolting them on later.</p></div></div>
+              <div><span class="principle-num">03</span><div><strong>Automate the repeatable</strong><p>One script, four stages, self-tests, and verifiable output.</p></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP PROJECT -->
+    <section class="section section-alt" id="project" aria-labelledby="project-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 // DEPLOYED_SYSTEMS</span>
+          <h2 id="project-title">NETWORK TELEMETRY<br><span class="accent">TESTBED</span></h2>
+          <p class="section-sub">MCA Major Project · Team of 2 · 2026 — Six protocols, one database, zero blind spots.</p>
+        </div>
+
+        <div class="case-study reveal">
+          <div class="case-banner">
+            <div>
+              <span class="case-kicker">FLAGSHIP RESEARCH // 2026</span>
+              <h3>Six-Protocol Monitoring &amp; Microburst Detection</h3>
+              <p>An emulated network testbed (Mininet, Open vSwitch, P4/BMv2) that collects telemetry through six independent methods into a single SQLite database, visualised on a live Flask dashboard.</p>
+            </div>
+            <div class="case-stat-stack">
+              <div><strong>6</strong><span>PROTOCOLS</span></div>
+              <div><strong>~40ms</strong><span>DETECTION WINDOW</span></div>
+              <div><strong>1,000</strong><span>PACKETS / BURST</span></div>
+            </div>
+          </div>
+
+          <div class="arch-flow" aria-label="Architecture pipeline">
+            <div class="arch-node"><span class="arch-step">STAGE 01</span><strong>EMULATED FABRIC</strong><small>Mininet · Open vSwitch · P4/BMv2</small></div>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><span class="arch-step">STAGE 02</span><strong>SIX COLLECTORS</strong><small>SNMP · NetFlow · sFlow · IPFIX · gNMI · INT</small></div>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><span class="arch-step">STAGE 03</span><strong>UNIFIED STORE</strong><small>SQLite database</small></div>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node arch-accent"><span class="arch-step">STAGE 04</span><strong>LIVE DASHBOARD</strong><small>Flask · real-time views</small></div>
+          </div>
+
+          <div class="case-body">
+            <div class="proto-selector" role="tablist" aria-label="Telemetry protocol details">
+              <button class="proto-tab is-active" type="button" role="tab" aria-selected="true" data-protocol="snmp">SNMP</button>
+              <button class="proto-tab" type="button" role="tab" aria-selected="false" data-protocol="netflow">NETFLOW V5</button>
+              <button class="proto-tab" type="button" role="tab" aria-selected="false" data-protocol="sflow">SFLOW V5</button>
+              <button class="proto-tab" type="button" role="tab" aria-selected="false" data-protocol="ipfix">IPFIX</button>
+              <button class="proto-tab" type="button" role="tab" aria-selected="false" data-protocol="gnmi">GNMI</button>
+              <button class="proto-tab" type="button" role="tab" aria-selected="false" data-protocol="int">INT</button>
+            </div>
+            <div class="proto-detail" id="proto-detail" role="tabpanel" aria-live="polite">
+              <span class="proto-detail-kicker" id="proto-role">POLLING · 5s INTERVAL</span>
+              <h4 id="proto-name">SNMP</h4>
+              <p id="proto-desc">Poller implemented in Python with snmpd. Reliable for interface counters and long-term trends — but a 5-second poll has less than a 1% chance of landing inside a ~40ms microburst.</p>
+            </div>
+          </div>
+
+          <div class="experiment">
+            <div class="experiment-head">
+              <span class="case-kicker">MICROBURST EXPERIMENT</span>
+              <h4>1,000 packets into a throttled queue.</h4>
+              <p>INT observed the queue build-up inside a <strong>~40ms window</strong> that a 5-second SNMP poll would very likely miss (&lt;1% chance of a poll landing in it).</p>
+            </div>
+            <div class="burst-viz" role="img" aria-label="Timeline comparison: SNMP polls every 5 seconds miss a 40 millisecond microburst, while In-band Network Telemetry captures it">
+              <div class="viz-row">
+                <span class="viz-label">SNMP · 5s POLL</span>
+                <div class="viz-track"><i class="poll-mark"></i><i class="poll-mark"></i><i class="poll-mark"></i><i class="poll-mark"></i><i class="poll-mark"></i><i class="poll-mark"></i><i class="poll-mark"></i></div>
+                <span class="viz-result viz-miss">MISSED</span>
+              </div>
+              <div class="viz-row viz-row-hot">
+                <span class="viz-label">INT · P4 STAMP</span>
+                <div class="viz-track"><i class="burst-window"></i></div>
+                <span class="viz-result viz-hit">CAPTURED ~40ms</span>
+              </div>
+              <div class="viz-axis"><span>0s</span><span>1s</span><span>2s</span><span>3s</span><span>4s</span><span>5s</span></div>
+            </div>
+          </div>
+
+          <div class="case-highlights">
+            <div class="highlight"><span class="hl-num">01</span><p>Built collectors, the SNMP poller and the gNMI agent/client in <strong>Python</strong>, plus a P4 program that stamps switch ID, timestamp and queue depth into packets as they cross each switch.</p></div>
+            <div class="highlight"><span class="hl-num">02</span><p>Automated the entire run with <strong>one script</strong> — four sequential stages, self-test modes, database reset and verification checks.</p></div>
+            <div class="highlight"><span class="hl-num">03</span><p>Documented limitations, prepared a project report and a <strong>research paper draft</strong>.</p></div>
+          </div>
+
+          <div class="case-footer">
+            <span class="case-footer-label">TOOLCHAIN</span>
+            <div class="chips">
+              <span>Python</span><span>P4</span><span>Mininet</span><span>Open vSwitch</span><span>Scapy</span><span>Flask</span><span>gRPC/gNMI</span><span>SQLite</span><span>softflowd</span><span>snmpd</span><span>iperf3</span><span>Bash</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 // TECH_STACK</span>
+          <h2 id="stack-title">TOOLS OF THE <span class="accent">TRADE</span>.</h2>
+          <p class="section-sub">Filter the arsenal by domain.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">ALL</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="cloud">CLOUD</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="security">SECURITY</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="network">NETWORK &amp; TELEMETRY</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="code">OS, CODE &amp; DATA</button>
+        </div>
+
+        <div class="stack-grid" id="stack-grid">
+          <article class="stack-card reveal" data-cat="cloud">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6 9.5 4.25 4.25 0 0 0 7 18Z"/></svg></span>
+            <h3>CLOUD PLATFORMS</h3>
+            <p>Microsoft Azure (AZ-900), AWS (EC2, S3), Cloud Infrastructure</p>
+          </article>
+          <article class="stack-card reveal" data-cat="security">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>CYBERSECURITY</h3>
+            <p>Ethical Hacking (CEH), Penetration Testing, Firewall Management, Network Security</p>
+          </article>
+          <article class="stack-card reveal" data-cat="network">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
+            <h3>NETWORKING &amp; TELEMETRY</h3>
+            <p>SNMP, NetFlow, sFlow, IPFIX, gNMI, INT, P4/BMv2, Mininet, Open vSwitch</p>
+          </article>
+          <article class="stack-card reveal" data-cat="code">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg></span>
+            <h3>OS &amp; TOOLS</h3>
+            <p>Linux Administration, Docker, Networking Fundamentals</p>
+          </article>
+          <article class="stack-card reveal" data-cat="code">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></span>
+            <h3>PROGRAMMING</h3>
+            <p>Python (Flask, Scapy, gRPC), Bash scripting</p>
+          </article>
+          <article class="stack-card reveal" data-cat="code">
+            <span class="stack-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+            <h3>DATABASES</h3>
+            <p>Database Management, SQL Basics, SQLite</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section section-alt" id="certs" aria-labelledby="certs-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 // CREDENTIALS</span>
+          <h2 id="certs-title">VERIFIED <span class="accent">CERTS</span>.</h2>
+          <p class="section-sub">Recognised credentials from EC-Council, Microsoft, and E &amp; ICT Academy, IIT Kanpur.</p>
+        </div>
+
+        <div class="cert-list">
+          <div class="cert-row reveal"><span class="cert-status active">ACTIVE</span><div><h3>Certified Ethical Hacker (CEH)</h3><p>EC-Council</p></div><span class="cert-date">CURRENT</span></div>
+          <div class="cert-row reveal"><span class="cert-status">2024</span><div><h3>Certified Cyber Security</h3><p>E &amp; ICT Academy, IIT Kanpur</p></div><span class="cert-date">MAR — MAY 2024</span></div>
+          <div class="cert-row reveal"><span class="cert-status">2023</span><div><h3>Advanced Cloud — Azure</h3><p>E &amp; ICT Academy, IIT Kanpur</p></div><span class="cert-date">SEP — NOV 2023</span></div>
+          <div class="cert-row reveal"><span class="cert-status">2023</span><div><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p>Microsoft</p></div><span class="cert-date">MAR — MAY 2023</span></div>
+          <div class="cert-row reveal"><span class="cert-status">2023</span><div><h3>Linux Administration</h3><p>E &amp; ICT Academy, IIT Kanpur</p></div><span class="cert-date">MAR — MAY 2023</span></div>
+          <div class="cert-row reveal"><span class="cert-status">2022</span><div><h3>Introduction to Cloud — AWS</h3><p>E &amp; ICT Academy, IIT Kanpur</p></div><span class="cert-date">OCT — DEC 2022</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <span class="section-index reveal">05 // COMMUNICATION</span>
+        <h2 id="contact-title" class="reveal">LET'S BUILD<br><span class="accent">SECURE SYSTEMS.</span></h2>
+        <p class="contact-lead reveal">Available for internships, security engineering roles, and collaborative telemetry research.</p>
+        <div class="contact-actions reveal">
+          <button class="btn btn-primary" type="button" id="copy-email" data-email="anuragramola20@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            COPY EMAIL
+          </button>
+          <a class="btn btn-outline" href="Anurag_CV.pdf" target="_blank" rel="noopener">VIEW CV PDF <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-grid reveal">
+          <a class="contact-card" href="mailto:anuragramola20@gmail.com">
+            <span class="cc-label">EMAIL</span><strong>anuragramola20@gmail.com</strong><span class="cc-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="tel:+917669390963">
+            <span class="cc-label">PHONE</span><strong>+91 7669390963</strong><span class="cc-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="https://github.com/Ancientkiler" target="_blank" rel="noopener">
+            <span class="cc-label">GITHUB</span><strong>github.com/Ancientkiler</strong><span class="cc-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>ANURAG<span class="accent">.SEC</span> // 2026</span>
+      <span>CEH · AZ-900 · NETWORK TELEMETRY</span>
+      <a href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
